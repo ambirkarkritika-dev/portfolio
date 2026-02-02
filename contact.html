@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact | Kritika</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body{background:#141e30;
+        color:white;
+        font-family:Arial;
+    }
+    nav{
+        display:flex;
+        justify-content:space-between;
+        padding:20px 50px;
+    }
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin-left:25px;
+    }
+    nav a:hover{color:#ffcc00;}
+
+    .contact{
+      max-width:400px;
+      margin:100px auto;
+      text-align:center;
+      animation:fade 1.2s;
+    }
+    input,textarea{
+      width:100%;
+      padding:10px;
+      margin:10px 0;
+      border:none;
+      border-radius:5px;
+    }
+    button{
+      padding:10px 30px;
+      background:#ffcc00;
+      border:none;
+      border-radius:20px;
+      font-weight:bold;
+    }
+
+    @keyframes fade{
+      from{opacity:0;}
+      to{opacity:1;}
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Kritika</h2>
+  <div>
+    <a href="index.html".html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="contact">
+  <h2 style="color:#ffcc00;">Contact Me</h2>
+  <input type="text" placeholder="Your Name">
+  <input type="email" placeholder="Your Email">
+  <textarea placeholder="Message"></textarea>
+  <button>Send</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>About | Kritika</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    
+    body{
+      background:linear-gradient(135deg, #141e30 0%, #243b55 100%);
+      color:white;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      min-height:100vh;
+    }
+    
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 50px;
+      background:rgba(0,0,0,0.3);
+      backdrop-filter:blur(10px);
+      position:sticky;
+      top:0;
+      z-index:100;
+    }
+    
+    nav h2{color:#ffcc00;margin:0;}
+    
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      transition:all 0.3s ease;
+      position:relative;
+    }
+    
+    nav a:hover{
+      color:#ffcc00;
+      transform:translateY(-3px);
+    }
+    
+    nav a::after{
+      content:'';
+      position:absolute;
+      bottom:-5px;
+      left:0;
+      width:0;
+      height:2px;
+      background:#ffcc00;
+      transition:width 0.3s ease;
+    }
+    
+    nav a:hover::after{width:100%;}
+
+    .container{
+      max-width:1000px;
+      margin:0 auto;
+      padding:50px 20px;
+    }
+
+    .about-header{
+      text-align:center;
+      margin-bottom:60px;
+      animation:slideDown 1s ease;
+    }
+
+    .about-header h1{
+      font-size:3em;
+      color:#ffcc00;
+      margin-bottom:20px;
+      text-shadow:2px 2px 4px rgba(0,0,0,0.5);
+    }
+
+    .about-header p{
+      font-size:1.1em;
+      color:#e0e0e0;
+      max-width:600px;
+      margin:0 auto;
+    }
+
+    .content-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+      margin-bottom:60px;
+      animation:fadeIn 1.5s ease;
+    }
+
+    .about-text{
+      animation:slideLeft 1s ease;
+    }
+
+    .about-text h2{
+      font-size:2em;
+      color:#ffcc00;
+      margin-bottom:20px;
+    }
+
+    .about-text p{
+      line-height:1.8;
+      font-size:1em;
+      margin-bottom:15px;
+      color:#d0d0d0;
+    }
+
+    .about-image{
+      animation:slideRight 1s ease;
+    }
+
+    .about-image img{
+      width:100%;
+      border-radius:15px;
+      box-shadow:0 10px 40px rgba(255,204,0,0.3);
+      transition:transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    .about-image img:hover{
+      transform:scale(1.05) rotateY(5deg);
+      box-shadow:0 15px 50px rgba(255,204,0,0.5);
+    }
+
+    
+
+    @keyframes slideDown{
+      from{opacity:0;transform:translateY(-30px);}
+      to{opacity:1;transform:translateY(0);}
+    }
+
+    @keyframes slideLeft{
+      from{opacity:0;transform:translateX(-50px);}
+      to{opacity:1;transform:translateX(0);}
+    }
+
+    @keyframes slideRight{
+      from{opacity:0;transform:translateX(50px);}
+      to{opacity:1;transform:translateX(0);}
+    }
+
+    @keyframes slideUp{
+      from{opacity:0;transform:translateY(30px);}
+      to{opacity:1;transform:translateY(0);}
+    }
+
+    @keyframes fadeIn{
+      from{opacity:0;}
+      to{opacity:1;}
+    }
+
+    @keyframes popIn{
+      from{opacity:0;transform:scale(0.8);}
+      to{opacity:1;transform:scale(1);}
+    }
+
+    @keyframes spin{
+      from{transform:rotate(0deg);}
+      to{transform:rotate(360deg);}
+    }
+
+    @keyframes pulse{
+      0%, 100%{transform:scale(1);}
+      50%{transform:scale(1.2);}
+    }
+
+    @media(max-width:768px){
+      nav{padding:15px 20px;flex-direction:column;}
+      nav a{margin-left:15px;}
+      .content-grid{grid-template-columns:1fr;}
+      .about-header h1{font-size:2em;}
+      
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Kritika</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="about-header">
+    <h1>About Me</h1>
+    <p>I'm a passionate frontend developer exploring creative web design with HTML, CSS, and JavaScript</p>
+  </div>
+
+  <div class="content-grid">
+    <div class="about-text">
+      <h2>Who I Am</h2>
+      <p>
+        I am a passionate learner exploring frontend development with a strong focus on creating clean, 
+        responsive, and beautifully animated websites. I combine creativity with technical skills to build 
+        engaging user experiences.
+      </p>
+      <p>
+        My journey in web development has taught me the importance of attention to detail, continuous learning, 
+        and staying updated with the latest industry trends. I thrive on turning ideas into interactive, 
+        visually appealing digital experiences.
+      </p>
+      <p>
+        When I'm not coding, you'll find me exploring new design trends, experimenting with animations, 
+        or contributing to open-source projects. I believe in the power of clean code and beautiful design.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="https://img.freepik.com/free-photo/copy-space-woman-presenting_23-2148666487.jpg?semt=ais_hybrid&w=740&q=80" 
+           alt="Developer workspace" title="My workspace inspiration">
+    </div>
+  </div>
+
+  
+</body>
+</html>
